@@ -1,0 +1,6 @@
+Student activity Monitoring system/ using event emitter module
+1. Create the events
+login : display: student logged successfully
+assignment : display : assignment submitted
+logout:display stiudent logged out
+exit:display:existing application
